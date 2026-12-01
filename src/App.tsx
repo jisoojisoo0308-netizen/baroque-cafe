@@ -41,6 +41,16 @@ const signatureMenu = [
     imageAlt: '부드러운 크림을 곁들인 디저트',
     className: 'cake',
   },
+  {
+    number: '05',
+    name: 'After Midnight',
+    koreanName: '얼그레이 바닐라 크림 라떼',
+    price: '7,000원',
+    image:
+      'https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=1000&q=85',
+    imageAlt: '부드러운 크림을 올린 라떼',
+    className: 'after-midnight',
+  },
 ]
 
 type FinnhubQuote = {
@@ -289,7 +299,7 @@ function App() {
             <h2>Made for<br /><em>your after hours.</em></h2>
           </div>
           <p className="section-aside">
-            늦은 밤의 감각을 담은 네 가지 시그니처.<br />
+            늦은 밤의 감각을 담은 다섯 가지 시그니처.<br />
             오늘의 마지막 순간을 천천히 음미해 보세요.
           </p>
         </div>
